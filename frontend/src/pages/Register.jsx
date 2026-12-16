@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://codeassess-production-c99d2237.up.railway.app";
 
 function Register() {
     const navigate = useNavigate();

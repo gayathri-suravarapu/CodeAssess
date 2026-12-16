@@ -13,7 +13,7 @@ function Leaderboard() {
   const fetchLeaderboard = async () => {
     try {
       const response = await fetch(
-        "http://localhost:8080/api/submissions/leaderboard",
+        "https://codeassess-production-c99d2237.up.railway.app/api/submissions/leaderboard",
         { credentials: "include" }
       );
 

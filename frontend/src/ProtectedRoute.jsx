@@ -6,7 +6,7 @@ function ProtectedRoute({ children }) {
   const [authenticated, setAuthenticated] = useState(false);
 
   useEffect(() => {
-    fetch("http://localhost:8080/api/auth/me", {
+    fetch("https://codeassess-production-c99d2237.up.railway.app/api/auth/me", {
       credentials: "include"
     })
       .then((response) => {

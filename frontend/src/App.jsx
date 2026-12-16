@@ -18,7 +18,7 @@ function Home() {
   const handleStartCoding = async () => {
     try {
       const response = await fetch(
-        "http://localhost:8080/api/auth/me",
+        "https://codeassess-production-c99d2237.up.railway.app/api/auth/me",
         {
           credentials: "include"
         }

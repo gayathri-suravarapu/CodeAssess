@@ -12,7 +12,7 @@ function Navbar() {
 
   const checkLogin = async () => {
     try {
-      const response = await fetch("http://localhost:8080/api/auth/me", {
+      const response = await fetch("https://codeassess-production-c99d2237.up.railway.app/api/auth/me", {
         credentials: "include"
       });
 
@@ -30,7 +30,7 @@ function Navbar() {
 
   const handleLogout = async () => {
     try {
-      await fetch("http://localhost:8080/api/auth/logout", {
+      await fetch("https://codeassess-production-c99d2237.up.railway.app/api/auth/logout", {
         method: "POST",
         credentials: "include"
       });

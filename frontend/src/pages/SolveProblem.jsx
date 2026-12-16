@@ -2,7 +2,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Editor from "@monaco-editor/react";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://codeassess-production-c99d2237.up.railway.app";
 
 const styles = {
     page: {

@@ -24,7 +24,7 @@ function Dashboard() {
   const loadDashboard = async () => {
     try {
       const userResponse = await fetch(
-        "http://localhost:8080/api/auth/me",
+        "https://codeassess-production-c99d2237.up.railway.app/api/auth/me",
         { credentials: "include" }
       );
 
@@ -38,16 +38,16 @@ function Dashboard() {
 
       const [statsResponse, questionsResponse, solvedResponse, recentResponse] =
         await Promise.all([
-          fetch("http://localhost:8080/api/submissions/stats", {
+          fetch("https://codeassess-production-c99d2237.up.railway.app/api/submissions/stats", {
             credentials: "include"
           }),
-          fetch("http://localhost:8080/api/questions", {
+          fetch("https://codeassess-production-c99d2237.up.railway.app/api/questions", {
             credentials: "include"
           }),
-          fetch("http://localhost:8080/api/submissions/solved", {
+          fetch("https://codeassess-production-c99d2237.up.railway.app/api/submissions/solved", {
             credentials: "include"
           }),
-          fetch("http://localhost:8080/api/submissions/recent", {
+          fetch("https://codeassess-production-c99d2237.up.railway.app/api/submissions/recent", {
             credentials: "include"
           })
         ]);
