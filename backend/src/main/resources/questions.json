@@ -1,0 +1,5802 @@
+[
+  {
+    "title": "Two Sum",
+    "description": "Given an array of integers and a target, print the 0-based indices of two distinct elements whose sum equals the target. It is guaranteed that exactly one pair exists.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains target.",
+    "outputFormat": "Print the two indices in increasing order.",
+    "constraints": "2 <= n <= 100000; -10^9 <= array[i], target <= 10^9.",
+    "sampleInput": "4\n2 7 11 15\n9",
+    "sampleOutput": "0 1",
+    "explanation": "The values 2 and 7 add to 9, and their indices are 0 and 1.",
+    "testCases": [
+      {
+        "input": "4\n2 7 11 15\n9",
+        "expectedOutput": "0 1",
+        "hidden": false
+      },
+      {
+        "input": "3\n3 2 4\n6",
+        "expectedOutput": "1 2",
+        "hidden": true
+      },
+      {
+        "input": "2\n-3 8\n5",
+        "expectedOutput": "0 1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Reverse an Array",
+    "description": "Given an array of integers, print its elements in reverse order.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the reversed array separated by spaces.",
+    "constraints": "1 <= n <= 100000; -10^9 <= array[i] <= 10^9.",
+    "sampleInput": "5\n1 2 3 4 5",
+    "sampleOutput": "5 4 3 2 1",
+    "explanation": "Print the elements from the last position to the first.",
+    "testCases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1",
+        "hidden": false
+      },
+      {
+        "input": "4\n8 -1 0 6",
+        "expectedOutput": "6 0 -1 8",
+        "hidden": true
+      },
+      {
+        "input": "1\n9",
+        "expectedOutput": "9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Even Numbers",
+    "description": "Given an array, count how many elements are even.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the count of even elements.",
+    "constraints": "1 <= n <= 100000; -10^9 <= array[i] <= 10^9.",
+    "sampleInput": "6\n1 2 3 4 5 6",
+    "sampleOutput": "3",
+    "explanation": "The even elements are 2, 4 and 6.",
+    "testCases": [
+      {
+        "input": "6\n1 2 3 4 5 6",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-4 -3 0 7 9",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "3\n1 3 5",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Find the Largest Element",
+    "description": "Given an array of integers, find and print the largest element.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the maximum element.",
+    "constraints": "1 <= n <= 100000; -10^9 <= array[i] <= 10^9.",
+    "sampleInput": "5\n10 25 7 40 15",
+    "sampleOutput": "40",
+    "explanation": "40 is greater than every other element.",
+    "testCases": [
+      {
+        "input": "5\n10 25 7 40 15",
+        "expectedOutput": "40",
+        "hidden": false
+      },
+      {
+        "input": "4\n-8 -2 -15 -4",
+        "expectedOutput": "-2",
+        "hidden": true
+      },
+      {
+        "input": "1\n12",
+        "expectedOutput": "12",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Palindrome String",
+    "description": "Given a string, determine whether it reads the same forward and backward. Comparison is case-sensitive.",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "inputFormat": "The input contains one string without spaces.",
+    "outputFormat": "Print YES if it is a palindrome; otherwise print NO.",
+    "constraints": "1 <= string length <= 100000.",
+    "sampleInput": "level",
+    "sampleOutput": "YES",
+    "explanation": "Reversing level gives the same string.",
+    "testCases": [
+      {
+        "input": "level",
+        "expectedOutput": "YES",
+        "hidden": false
+      },
+      {
+        "input": "hello",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "madam",
+        "expectedOutput": "YES",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum of Digits",
+    "description": "Given a non-negative integer, find the sum of its digits.",
+    "difficulty": "Easy",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one non-negative integer n.",
+    "outputFormat": "Print the sum of its digits.",
+    "constraints": "0 <= n <= 10^18.",
+    "sampleInput": "1234",
+    "sampleOutput": "10",
+    "explanation": "1 + 2 + 3 + 4 = 10.",
+    "testCases": [
+      {
+        "input": "1234",
+        "expectedOutput": "10",
+        "hidden": false
+      },
+      {
+        "input": "9005",
+        "expectedOutput": "14",
+        "hidden": true
+      },
+      {
+        "input": "0",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Array Sum",
+    "description": "Find the sum of all elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "20",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "20",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "6",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "32",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Array Product",
+    "description": "Find the product of all elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "288",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "288",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "8820",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Smallest Element",
+    "description": "Find the smallest element.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Positive Values",
+    "description": "Count elements greater than zero.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Negative Values",
+    "description": "Count elements less than zero.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Zero Values",
+    "description": "Count elements equal to zero.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Odd Numbers",
+    "description": "Count odd elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Array Average",
+    "description": "Find the arithmetic mean, printed to two decimal places.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "4.00",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "4.00",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "1.20",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "5.33",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Array Range",
+    "description": "Find the difference between the maximum and minimum values.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "7",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "7",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "14",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Distinct Values",
+    "description": "Count the number of distinct values.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Second Largest Distinct Value",
+    "description": "Find the second largest distinct value, or NONE if it does not exist.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "6",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "6",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Second Smallest Distinct Value",
+    "description": "Find the second smallest distinct value, or NONE if it does not exist.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sort Array Ascending",
+    "description": "Print the array in ascending order.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "1 2 3 6 8",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "1 2 3 6 8",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-5 -2 0 4 9",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "2 2 5 7 7 9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sort Array Descending",
+    "description": "Print the array in descending order.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "8 6 3 2 1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "8 6 3 2 1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "9 4 0 -2 -5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "9 7 7 5 2 2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Even Element Sum",
+    "description": "Find the sum of all even elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "16",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "16",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Odd Element Sum",
+    "description": "Find the sum of all odd elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "28",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Maximum Frequency",
+    "description": "Find the highest frequency of any value.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Array Median",
+    "description": "Find the median, printed as an integer or with two decimal places.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "3",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "6.00",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Nondecreasing Array",
+    "description": "Determine whether the array is sorted in nondecreasing order.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "NO",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Unique Array",
+    "description": "Determine whether every array element is distinct.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "YES",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "YES",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "YES",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Replace Negative Values",
+    "description": "Replace every negative value with zero.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "3 8 1 6 2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "3 8 1 6 2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "0 4 0 9 0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7 7 2 5 2 9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Move Zeros to End",
+    "description": "Move all zero values to the end while preserving the order of other values.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "3 8 1 6 2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "3 8 1 6 2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-5 4 -2 9 0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7 7 2 5 2 9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Prefix Sum Array",
+    "description": "Print the running prefix sums.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "3 11 12 18 20",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "3 11 12 18 20",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-5 -1 -3 6 6",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7 14 16 21 23 32",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Adjacent Differences",
+    "description": "Print the difference between each pair of adjacent elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "5 -7 5 -4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "5 -7 5 -4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "9 -6 11 -9",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "0 -5 3 -3 7",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Absolute Value Array",
+    "description": "Print the absolute value of every element.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "3 8 1 6 2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "3 8 1 6 2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "5 4 2 9 0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "7 7 2 5 2 9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Classify Array Values",
+    "description": "Print POS, NEG or ZERO for each element.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "POS POS POS POS POS",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "POS POS POS POS POS",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "NEG POS NEG POS ZERO",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "POS POS POS POS POS POS",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Product Except Self",
+    "description": "For each index, print the product of all other elements.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "96 36 288 48 144",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "96 36 288 48 144",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "0 0 0 0 360",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "1260 1260 4410 1764 4410 980",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Equilibrium Index",
+    "description": "Print the first index where the sum on the left equals the sum on the right, or -1.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "-1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "-1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "-1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Multiples of K",
+    "description": "Count elements divisible by k.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n3",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n3",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n3",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n3",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Multiples of K",
+    "description": "Find the sum of elements divisible by k.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n3",
+    "sampleOutput": "9",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n3",
+        "expectedOutput": "9",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n3",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n3",
+        "expectedOutput": "9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Above K",
+    "description": "Count elements strictly greater than k.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n4",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n4",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n4",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n4",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Below K",
+    "description": "Count elements strictly less than k.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n4",
+    "sampleOutput": "3",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n4",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n4",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n4",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "First Occurrence of K",
+    "description": "Find the first index of k, or -1 if absent.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n2",
+    "sampleOutput": "4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n2",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n2",
+        "expectedOutput": "-1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n2",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Last Occurrence of K",
+    "description": "Find the last index of k, or -1 if absent.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n2",
+    "sampleOutput": "4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n2",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n2",
+        "expectedOutput": "-1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n2",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Frequency of K",
+    "description": "Count how many times k occurs.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n2",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n2",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n2",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n2",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Pairs with Sum K",
+    "description": "Count index pairs whose values add up to k.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n7",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n7",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n7",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Closest Value to K",
+    "description": "Print the array value with the smallest absolute difference from k; choose the smaller value in a tie.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n5",
+    "sampleOutput": "6",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n5",
+        "expectedOutput": "6",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n5",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n5",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Rotate Array Left by K",
+    "description": "Rotate the array left by k positions.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "1 6 2 3 8",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "1 6 2 3 8",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "-2 9 0 -5 4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "2 5 2 9 7 7",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Rotate Array Right by K",
+    "description": "Rotate the array right by k positions.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2",
+    "sampleOutput": "6 2 3 8 1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2",
+        "expectedOutput": "6 2 3 8 1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0",
+        "expectedOutput": "9 0 -5 4 -2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9",
+        "expectedOutput": "2 9 7 7 2 5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 2",
+    "description": "Given an integer array, count the elements divisible by 2.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n2",
+    "sampleOutput": "3",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n2",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n2",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n2",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 3",
+    "description": "Given an integer array, count the elements divisible by 3.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n3",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n3",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n3",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n3",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 4",
+    "description": "Given an integer array, count the elements divisible by 4.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n4",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n4",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n4",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n4",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 5",
+    "description": "Given an integer array, count the elements divisible by 5.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n5",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n5",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n5",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n5",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 6",
+    "description": "Given an integer array, count the elements divisible by 6.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n6",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n6",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n6",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n6",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 7",
+    "description": "Given an integer array, count the elements divisible by 7.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n7",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n7",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n7",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 8",
+    "description": "Given an integer array, count the elements divisible by 8.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n8",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n8",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n8",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n8",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 9",
+    "description": "Given an integer array, count the elements divisible by 9.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n9",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n9",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n9",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n9",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 10",
+    "description": "Given an integer array, count the elements divisible by 10.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n10",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n10",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n10",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n10",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 11",
+    "description": "Given an integer array, count the elements divisible by 11.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n11",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n11",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n11",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n11",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 12",
+    "description": "Given an integer array, count the elements divisible by 12.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n12",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n12",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n12",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n12",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 13",
+    "description": "Given an integer array, count the elements divisible by 13.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n13",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n13",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n13",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n13",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 14",
+    "description": "Given an integer array, count the elements divisible by 14.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n14",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n14",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n14",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n14",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 15",
+    "description": "Given an integer array, count the elements divisible by 15.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n15",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n15",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n15",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n15",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Elements Divisible by 16",
+    "description": "Given an integer array, count the elements divisible by 16.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n16",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n16",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n16",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n16",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 2",
+    "description": "Given an integer array, find the sum of elements divisible by 2.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n2",
+    "sampleOutput": "16",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n2",
+        "expectedOutput": "16",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n2",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n2",
+        "expectedOutput": "4",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 3",
+    "description": "Given an integer array, find the sum of elements divisible by 3.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n3",
+    "sampleOutput": "9",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n3",
+        "expectedOutput": "9",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n3",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n3",
+        "expectedOutput": "9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 4",
+    "description": "Given an integer array, find the sum of elements divisible by 4.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n4",
+    "sampleOutput": "8",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n4",
+        "expectedOutput": "8",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n4",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n4",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 5",
+    "description": "Given an integer array, find the sum of elements divisible by 5.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n5",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n5",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n5",
+        "expectedOutput": "-5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n5",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 6",
+    "description": "Given an integer array, find the sum of elements divisible by 6.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n6",
+    "sampleOutput": "6",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n6",
+        "expectedOutput": "6",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n6",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n6",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 7",
+    "description": "Given an integer array, find the sum of elements divisible by 7.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n7",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n7",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n7",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n7",
+        "expectedOutput": "14",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 8",
+    "description": "Given an integer array, find the sum of elements divisible by 8.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n8",
+    "sampleOutput": "8",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n8",
+        "expectedOutput": "8",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n8",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n8",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 9",
+    "description": "Given an integer array, find the sum of elements divisible by 9.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n9",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n9",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n9",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n9",
+        "expectedOutput": "9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 10",
+    "description": "Given an integer array, find the sum of elements divisible by 10.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n10",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n10",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n10",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n10",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 11",
+    "description": "Given an integer array, find the sum of elements divisible by 11.",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n11",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n11",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n11",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n11",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 12",
+    "description": "Given an integer array, find the sum of elements divisible by 12.",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n12",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n12",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n12",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n12",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 13",
+    "description": "Given an integer array, find the sum of elements divisible by 13.",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n13",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n13",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n13",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n13",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 14",
+    "description": "Given an integer array, find the sum of elements divisible by 14.",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n14",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n14",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n14",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n14",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 15",
+    "description": "Given an integer array, find the sum of elements divisible by 15.",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n15",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n15",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n15",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n15",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum Elements Divisible by 16",
+    "description": "Given an integer array, find the sum of elements divisible by 16.",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n16",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n16",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n16",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n16",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "String Length",
+    "description": "Find the number of characters in the input string.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "11",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "11",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "15",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Convert to Uppercase",
+    "description": "Convert all lowercase letters to uppercase.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "PROGRAMMING",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "PROGRAMMING",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "LEVEL",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "DATA STRUCTURES",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Convert to Lowercase",
+    "description": "Convert all uppercase letters to lowercase.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "data structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Vowels",
+    "description": "Count the vowels in the input text.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "3",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Consonants",
+    "description": "Count alphabetic consonants in the input text.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "8",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "8",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "9",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Spaces",
+    "description": "Count the space characters.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "0",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Words",
+    "description": "Count the words separated by whitespace.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "1",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Reverse a String",
+    "description": "Print the input string in reverse order.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "gnimmargorp",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "gnimmargorp",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "serutcurtS ataD",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "First Character",
+    "description": "Print the first character.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "p",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "p",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "l",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "D",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Last Character",
+    "description": "Print the last character.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "g",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "g",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "l",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "s",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Spaces",
+    "description": "Remove all spaces from the text.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "DataStructures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Toggle Letter Case",
+    "description": "Change uppercase letters to lowercase and lowercase letters to uppercase.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "PROGRAMMING",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "PROGRAMMING",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "LEVEL",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "dATA sTRUCTURES",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Digits in Text",
+    "description": "Count digit characters in the input.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "0",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Alphabetic Characters",
+    "description": "Count alphabetic characters.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "11",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "11",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "14",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Alphanumeric Characters",
+    "description": "Count letters and digits.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "11",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "11",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "14",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Distinct Characters",
+    "description": "Count distinct characters, including spaces.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "8",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "8",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "10",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "First Non-Repeating Character",
+    "description": "Print the first character that occurs exactly once, or NONE.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "p",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "p",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "v",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "D",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Most Frequent Character",
+    "description": "Print the most frequent character; break ties by earliest appearance.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "r",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "r",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "l",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "t",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sort Characters",
+    "description": "Print all characters in ascending character order.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "aggimmnoprr",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "aggimmnoprr",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "eellv",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": " DSaacerrstttuu",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Vowels",
+    "description": "Remove all vowels from the input text.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "prgrmmng",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "prgrmmng",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "lvl",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Dt Strctrs",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Starts with Vowel",
+    "description": "Print YES if the first character is a vowel; otherwise NO.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "NO",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Ends with Vowel",
+    "description": "Print YES if the last character is a vowel; otherwise NO.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "NO",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "String Palindrome Check",
+    "description": "Check whether the input text is a palindrome.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "NO",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "YES",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Duplicate String",
+    "description": "Print the input string twice consecutively.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programmingprogramming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programmingprogramming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "levellevel",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data StructuresData Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Replace Spaces with Hyphens",
+    "description": "Replace every space with a hyphen.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data-Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Alphabetic String",
+    "description": "Print YES if all characters are alphabetic; otherwise NO.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "YES",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "YES",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "YES",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Numeric String",
+    "description": "Print YES if all characters are digits; otherwise NO.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "NO",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Trim Outer Spaces",
+    "description": "Remove leading and trailing whitespace.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character A",
+    "description": "Count occurrences of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "1",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character E",
+    "description": "Count occurrences of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "0",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character I",
+    "description": "Count occurrences of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "1",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character O",
+    "description": "Count occurrences of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "1",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character U",
+    "description": "Count occurrences of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "0",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Character A",
+    "description": "Remove every occurrence of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "progrmming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "progrmming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Dt Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Character E",
+    "description": "Remove every occurrence of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "lvl",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data Structurs",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Character I",
+    "description": "Remove every occurrence of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programmng",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programmng",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Character O",
+    "description": "Remove every occurrence of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "prgramming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "prgramming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data Structures",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Character U",
+    "description": "Remove every occurrence of the specified lowercase vowel.",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "inputFormat": "The input contains one line of text.",
+    "outputFormat": "Print the requested string or count.",
+    "constraints": "1 <= input length <= 100000.",
+    "sampleInput": "programming",
+    "sampleOutput": "programming",
+    "explanation": "Scan or transform the input string according to the stated operation.",
+    "testCases": [
+      {
+        "input": "programming",
+        "expectedOutput": "programming",
+        "hidden": false
+      },
+      {
+        "input": "level",
+        "expectedOutput": "level",
+        "hidden": true
+      },
+      {
+        "input": "Data Structures",
+        "expectedOutput": "Data Strctres",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Factorial of Last Digit",
+    "description": "Find the factorial of the last digit of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "720",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "720",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "120",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Prime Number Check",
+    "description": "Determine whether n is prime.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "NO",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Even Number Check",
+    "description": "Determine whether n is even.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "YES",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "YES",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Odd Number Check",
+    "description": "Determine whether n is odd.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "NO",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "YES",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "YES",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Square of a Number",
+    "description": "Print n squared.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "1296",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "1296",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "6561",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "15625",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Cube of a Number",
+    "description": "Print n cubed.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "46656",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "46656",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "531441",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "1953125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Integer Square Root",
+    "description": "Print the floor of the square root of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "6",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "6",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "11",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Digits of Number",
+    "description": "Count the decimal digits of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "2",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "2",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "3",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Reverse Digits",
+    "description": "Reverse the decimal digits of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "63",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "63",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "18",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "521",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Product of Digits",
+    "description": "Find the product of the digits of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "18",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "18",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "8",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "10",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Digit Sum",
+    "description": "Find the sum of the digits of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "9",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "9",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "8",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Digital Root",
+    "description": "Repeatedly add digits until one digit remains.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "9",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "9",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "8",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Perfect Number Check",
+    "description": "Determine whether n equals the sum of its positive proper divisors.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "NO",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Armstrong Number Check",
+    "description": "Determine whether n equals the sum of its digits each raised to the number of digits.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "NO",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Binary Representation",
+    "description": "Print the binary representation of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "100100",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "100100",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "1010001",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "1111101",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Octal Representation",
+    "description": "Print the octal representation of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "44",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "44",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "121",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "175",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Hexadecimal Representation",
+    "description": "Print the uppercase hexadecimal representation of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "24",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "24",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "51",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "7D",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum from One to N",
+    "description": "Find 1 + 2 + ... + n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "666",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "666",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "3321",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "7875",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum of Squares to N",
+    "description": "Find 1² + 2² + ... + n².",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "16206",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "16206",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "180441",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "658875",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum of Cubes to N",
+    "description": "Find 1³ + 2³ + ... + n³.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "443556",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "443556",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "11029041",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "62015625",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Power of Two Check",
+    "description": "Determine whether n is a positive power of two.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "NO",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "NO",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "NO",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "NO",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Trailing Zeroes in Factorial",
+    "description": "Count trailing zeroes in n factorial.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "8",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "8",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "19",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "31",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Set Bits",
+    "description": "Count the number of 1 bits in the binary representation of n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "2",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Next Even Number",
+    "description": "Print the smallest even integer greater than or equal to n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "82",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "126",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Next Odd Number",
+    "description": "Print the smallest odd integer greater than or equal to n.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "37",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "37",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "81",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Clamp Number",
+    "description": "Print n limited to the inclusive range 10 through 100.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains one integer n.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81",
+        "expectedOutput": "81",
+        "hidden": true
+      },
+      {
+        "input": "125",
+        "expectedOutput": "100",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 2",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n2",
+    "sampleOutput": "2",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n2",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "81\n2",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n2",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 3",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n3",
+    "sampleOutput": "3",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n3",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "81\n3",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "125\n3",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 4",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n4",
+    "sampleOutput": "4",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n4",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "81\n4",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n4",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 5",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n5",
+    "sampleOutput": "1",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n5",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "81\n5",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n5",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 6",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n6",
+    "sampleOutput": "6",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n6",
+        "expectedOutput": "6",
+        "hidden": false
+      },
+      {
+        "input": "81\n6",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "125\n6",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 7",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n7",
+    "sampleOutput": "1",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n7",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "81\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 8",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n8",
+    "sampleOutput": "4",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n8",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "81\n8",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n8",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 9",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n9",
+    "sampleOutput": "9",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n9",
+        "expectedOutput": "9",
+        "hidden": false
+      },
+      {
+        "input": "81\n9",
+        "expectedOutput": "9",
+        "hidden": true
+      },
+      {
+        "input": "125\n9",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 10",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n10",
+    "sampleOutput": "2",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n10",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "81\n10",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n10",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "GCD with 11",
+    "description": "Find the greatest common divisor of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n11",
+    "sampleOutput": "1",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n11",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "81\n11",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n11",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 2",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Medium",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n2",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n2",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81\n2",
+        "expectedOutput": "162",
+        "hidden": true
+      },
+      {
+        "input": "125\n2",
+        "expectedOutput": "250",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 3",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n3",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n3",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81\n3",
+        "expectedOutput": "81",
+        "hidden": true
+      },
+      {
+        "input": "125\n3",
+        "expectedOutput": "375",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 4",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n4",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n4",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81\n4",
+        "expectedOutput": "324",
+        "hidden": true
+      },
+      {
+        "input": "125\n4",
+        "expectedOutput": "500",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 5",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n5",
+    "sampleOutput": "180",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n5",
+        "expectedOutput": "180",
+        "hidden": false
+      },
+      {
+        "input": "81\n5",
+        "expectedOutput": "405",
+        "hidden": true
+      },
+      {
+        "input": "125\n5",
+        "expectedOutput": "125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 6",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n6",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n6",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81\n6",
+        "expectedOutput": "162",
+        "hidden": true
+      },
+      {
+        "input": "125\n6",
+        "expectedOutput": "750",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 7",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n7",
+    "sampleOutput": "252",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n7",
+        "expectedOutput": "252",
+        "hidden": false
+      },
+      {
+        "input": "81\n7",
+        "expectedOutput": "567",
+        "hidden": true
+      },
+      {
+        "input": "125\n7",
+        "expectedOutput": "875",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 8",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n8",
+    "sampleOutput": "72",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n8",
+        "expectedOutput": "72",
+        "hidden": false
+      },
+      {
+        "input": "81\n8",
+        "expectedOutput": "648",
+        "hidden": true
+      },
+      {
+        "input": "125\n8",
+        "expectedOutput": "1000",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 9",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n9",
+    "sampleOutput": "36",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n9",
+        "expectedOutput": "36",
+        "hidden": false
+      },
+      {
+        "input": "81\n9",
+        "expectedOutput": "81",
+        "hidden": true
+      },
+      {
+        "input": "125\n9",
+        "expectedOutput": "1125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 10",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n10",
+    "sampleOutput": "180",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n10",
+        "expectedOutput": "180",
+        "hidden": false
+      },
+      {
+        "input": "81\n10",
+        "expectedOutput": "810",
+        "hidden": true
+      },
+      {
+        "input": "125\n10",
+        "expectedOutput": "250",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LCM with 11",
+    "description": "Find the least common multiple of n and the fixed value k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n11",
+    "sampleOutput": "396",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n11",
+        "expectedOutput": "396",
+        "hidden": false
+      },
+      {
+        "input": "81\n11",
+        "expectedOutput": "891",
+        "hidden": true
+      },
+      {
+        "input": "125\n11",
+        "expectedOutput": "1375",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remainder after Division by 2",
+    "description": "Find the remainder when n is divided by k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n2",
+    "sampleOutput": "0",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n2",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "81\n2",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n2",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remainder after Division by 3",
+    "description": "Find the remainder when n is divided by k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n3",
+    "sampleOutput": "0",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n3",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "81\n3",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "125\n3",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remainder after Division by 4",
+    "description": "Find the remainder when n is divided by k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n4",
+    "sampleOutput": "0",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n4",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "81\n4",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n4",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remainder after Division by 5",
+    "description": "Find the remainder when n is divided by k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n5",
+    "sampleOutput": "1",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n5",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "81\n5",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "125\n5",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remainder after Division by 6",
+    "description": "Find the remainder when n is divided by k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n6",
+    "sampleOutput": "0",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n6",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "81\n6",
+        "expectedOutput": "3",
+        "hidden": true
+      },
+      {
+        "input": "125\n6",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Raise Number to Power 2",
+    "description": "Print n raised to the fixed power k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n2",
+    "sampleOutput": "1296",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n2",
+        "expectedOutput": "1296",
+        "hidden": false
+      },
+      {
+        "input": "81\n2",
+        "expectedOutput": "6561",
+        "hidden": true
+      },
+      {
+        "input": "125\n2",
+        "expectedOutput": "15625",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Raise Number to Power 3",
+    "description": "Print n raised to the fixed power k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n3",
+    "sampleOutput": "46656",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n3",
+        "expectedOutput": "46656",
+        "hidden": false
+      },
+      {
+        "input": "81\n3",
+        "expectedOutput": "531441",
+        "hidden": true
+      },
+      {
+        "input": "125\n3",
+        "expectedOutput": "1953125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Raise Number to Power 4",
+    "description": "Print n raised to the fixed power k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n4",
+    "sampleOutput": "1679616",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n4",
+        "expectedOutput": "1679616",
+        "hidden": false
+      },
+      {
+        "input": "81\n4",
+        "expectedOutput": "43046721",
+        "hidden": true
+      },
+      {
+        "input": "125\n4",
+        "expectedOutput": "244140625",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Raise Number to Power 5",
+    "description": "Print n raised to the fixed power k.",
+    "difficulty": "Hard",
+    "topic": "Mathematics",
+    "inputFormat": "The input contains two integers n and k on separate lines.",
+    "outputFormat": "Print the required numerical result.",
+    "constraints": "0 <= n <= 100000 for applicable operations; inputs are chosen to keep results within signed 64-bit range.",
+    "sampleInput": "36\n5",
+    "sampleOutput": "60466176",
+    "explanation": "Apply the mathematical definition of the requested operation.",
+    "testCases": [
+      {
+        "input": "36\n5",
+        "expectedOutput": "60466176",
+        "hidden": false
+      },
+      {
+        "input": "81\n5",
+        "expectedOutput": "3486784401",
+        "hidden": true
+      },
+      {
+        "input": "125\n5",
+        "expectedOutput": "30517578125",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 5",
+    "description": "Count the array elements strictly greater than 5.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n5",
+    "sampleOutput": "2",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n5",
+        "expectedOutput": "2",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n5",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n5",
+        "expectedOutput": "3",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 6",
+    "description": "Count the array elements strictly greater than 6.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n6",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n6",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n6",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n6",
+        "expectedOutput": "3",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 7",
+    "description": "Count the array elements strictly greater than 7.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n7",
+    "sampleOutput": "1",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n7",
+        "expectedOutput": "1",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n7",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 8",
+    "description": "Count the array elements strictly greater than 8.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n8",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n8",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n8",
+        "expectedOutput": "1",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n8",
+        "expectedOutput": "1",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 9",
+    "description": "Count the array elements strictly greater than 9.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n9",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n9",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n9",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n9",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 10",
+    "description": "Count the array elements strictly greater than 10.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n10",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n10",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n10",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n10",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 11",
+    "description": "Count the array elements strictly greater than 11.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n11",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n11",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n11",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n11",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 12",
+    "description": "Count the array elements strictly greater than 12.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n12",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n12",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n12",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n12",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 13",
+    "description": "Count the array elements strictly greater than 13.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n13",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n13",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n13",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n13",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 14",
+    "description": "Count the array elements strictly greater than 14.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n14",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n14",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n14",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n14",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 15",
+    "description": "Count the array elements strictly greater than 15.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n15",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n15",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n15",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n15",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 16",
+    "description": "Count the array elements strictly greater than 16.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n16",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n16",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n16",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n16",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 17",
+    "description": "Count the array elements strictly greater than 17.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n17",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n17",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n17",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n17",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 18",
+    "description": "Count the array elements strictly greater than 18.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n18",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n18",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n18",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n18",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 19",
+    "description": "Count the array elements strictly greater than 19.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n19",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n19",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n19",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n19",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 20",
+    "description": "Count the array elements strictly greater than 20.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n20",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n20",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n20",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n20",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 21",
+    "description": "Count the array elements strictly greater than 21.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n21",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n21",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n21",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n21",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 22",
+    "description": "Count the array elements strictly greater than 22.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n22",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n22",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n22",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n22",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 23",
+    "description": "Count the array elements strictly greater than 23.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n23",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n23",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n23",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n23",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 24",
+    "description": "Count the array elements strictly greater than 24.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n24",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n24",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n24",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n24",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Greater Than 25",
+    "description": "Count the array elements strictly greater than 25.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n25",
+    "sampleOutput": "0",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n25",
+        "expectedOutput": "0",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n25",
+        "expectedOutput": "0",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n25",
+        "expectedOutput": "0",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 5",
+    "description": "Count the array elements strictly less than 5.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n5",
+    "sampleOutput": "3",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n5",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n5",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n5",
+        "expectedOutput": "2",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 6",
+    "description": "Count the array elements strictly less than 6.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n6",
+    "sampleOutput": "3",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n6",
+        "expectedOutput": "3",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n6",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n6",
+        "expectedOutput": "3",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 7",
+    "description": "Count the array elements strictly less than 7.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n7",
+    "sampleOutput": "4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n7",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n7",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n7",
+        "expectedOutput": "3",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 8",
+    "description": "Count the array elements strictly less than 8.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n8",
+    "sampleOutput": "4",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n8",
+        "expectedOutput": "4",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n8",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n8",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 9",
+    "description": "Count the array elements strictly less than 9.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n9",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n9",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n9",
+        "expectedOutput": "4",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n9",
+        "expectedOutput": "5",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 10",
+    "description": "Count the array elements strictly less than 10.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n10",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n10",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n10",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n10",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 11",
+    "description": "Count the array elements strictly less than 11.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n11",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n11",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n11",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n11",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 12",
+    "description": "Count the array elements strictly less than 12.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n12",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n12",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n12",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n12",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 13",
+    "description": "Count the array elements strictly less than 13.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n13",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n13",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n13",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n13",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 14",
+    "description": "Count the array elements strictly less than 14.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n14",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n14",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n14",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n14",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Values Less Than 15",
+    "description": "Count the array elements strictly less than 15.",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "inputFormat": "The first line contains n. The second line contains n integers. The third line contains the value k.",
+    "outputFormat": "Print the required result as described.",
+    "constraints": "1 <= n <= 100000; array values are integers in the range -10^6 to 10^6.",
+    "sampleInput": "5\n3 8 1 6 2\n15",
+    "sampleOutput": "5",
+    "explanation": "Process the array once or sort it as needed, then print the computed result.",
+    "testCases": [
+      {
+        "input": "5\n3 8 1 6 2\n15",
+        "expectedOutput": "5",
+        "hidden": false
+      },
+      {
+        "input": "5\n-5 4 -2 9 0\n15",
+        "expectedOutput": "5",
+        "hidden": true
+      },
+      {
+        "input": "6\n7 7 2 5 2 9\n15",
+        "expectedOutput": "6",
+        "hidden": true
+      }
+    ]
+  }
+]
