@@ -5,7 +5,6 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/import")
-@CrossOrigin(origins = "http://localhost:5173")
 public class QuestionImportController {
 
     private final QuestionImportService questionImportService;
